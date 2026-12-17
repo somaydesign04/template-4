@@ -1,0 +1,20 @@
+.site-container[data-v-56a6c915] {
+    background: #f7edc5;
+    height: 100vh;
+    height: 100dvh;
+    inset: 0;
+    max-width: 100vw;
+    overflow: hidden;
+    position: fixed;
+    width: 100%;
+    -webkit-overflow-scrolling: touch
+}
+
+.template-frame[data-v-56a6c915] {
+    border: 0;
+    display: block;
+    height: 100% !important;
+    max-width: 100% !important;
+    min-width: 100% !important;
+    width: 1px !important
+}
